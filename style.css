@@ -12,3 +12,41 @@
 .satellite-zy{right:12%;bottom:48px;--bot:#d0d0d4;animation-delay:-5.5s}.cards{grid-template-columns:repeat(2,1fr)}.cards .bot-card:nth-child(4){transition-delay:.24s}.zy-visual .bot-portrait{animation-delay:-3s}.card-copy p{min-height:0}.tags{min-height:0;margin-bottom:12px}
 @media(max-width:600px){.cards{grid-template-columns:1fr}.satellite-zy{right:2%;bottom:36px}.demo-tabs{grid-template-columns:repeat(2,1fr)}.filters{flex-wrap:wrap;justify-content:flex-start}}
 .c2{right:1%;bottom:31%}
+
+/* Offline website notice */
+.card-link-off{color:var(--muted);min-height:61px}
+
+/* Readability and touch targets on phones and small tablets */
+@media(max-width:800px){
+  .hero .eyebrow,.closing .eyebrow,.section-heading .eyebrow,.play-copy>.eyebrow,
+  .quiet,.hero-bottom,.nav-cta,.index,.pill,.floating-tag,.bot-title>span,.tags span,
+  .filters button,.filters button span,.private-note,.collection-foot,.collection-foot span:last-child,
+  .tab-number,.demo-tabs small,.demo-disclaimer,.window-top,.channel small,.msg time,.msg strong small,
+  .embed p,.embed-label,.message-input,.replay,footer,footer>span,footer>a:last-child{font-size:11px}
+  .msg strong,.msg p,.embed p{font-size:12px}
+  /* the orbit graphic is scaled down, so size its labels up to compensate */
+  .universe .sat-name small,.universe .orbit-caption{font-size:13px;letter-spacing:.5px}
+  /* too small to read inside the planet; the caption under the orbit covers it */
+  .planet-center small{display:none}
+  .nav nav a,.nav-cta,.replay,footer a,.filters button{min-height:44px;display:inline-flex;align-items:center}
+  .replay{display:flex;margin:6px auto 8px;padding:0 16px}
+  .motion-toggle{width:44px;height:44px}
+  .brand{min-height:44px}
+  .filters button{padding:0 9px}
+  .demo-content{height:auto;min-height:290px}
+}
+@media(max-width:600px){
+  .nav{height:auto;flex-wrap:wrap;padding-top:14px}
+  .nav nav{display:flex;order:3;width:100%;justify-content:center;gap:32px;font-size:13px;margin-top:6px}
+  .nav nav span{font-size:11px}
+  .hero{padding-top:36px}
+  .demo-content{min-height:320px}
+}
+
+/* Bigger click area for the small text controls on every screen size */
+.replay,footer>a:last-child{min-height:44px;display:flex;align-items:center;justify-content:center}
+.replay{margin:6px auto 8px;padding:0 16px}
+@media(max-width:380px){.shell{width:calc(100% - 32px)}.nav{width:calc(100% - 32px)}.brand{font-size:19px}.nav-cta span{margin-left:8px}}
+@media(max-width:380px){.hero h1{font-size:39px}.button{white-space:nowrap}.filters button{padding:0 6px}}
+@media(max-width:800px){main{overflow-x:clip}}
+@media(min-width:601px) and (max-width:800px){.satellite-dea{right:-12px;flex-direction:column;gap:8px}}
