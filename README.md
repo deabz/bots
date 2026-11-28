@@ -1,6 +1,6 @@
 # dea's bots
 
-A static showcase website for psy, dea, and ab Security.
+A static showcase website for psy, dea, ab Security, and zy.
 
 ## Run locally
 
